@@ -1,0 +1,9 @@
+# Simulation outputs
+build/
+*.vvp
+*.vcd
+*.out
+
+# Waveforms and local logs
+*.fst
+*.ghw

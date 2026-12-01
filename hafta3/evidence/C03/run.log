@@ -1,0 +1,6 @@
+VCD info: dumpfile build/uart_c03.vcd opened for output.
+Back-to-back son rx_data=0x96 frame_err=0
+Busy iken tx_busy=1 -> yeni start (0x3C) gonderiliyor
+Busy sonrasi rx_data=0x5a frame_err=0
+Reset sirasinda tx_busy=0 rx_valid=0 frame_err=0
+tb/tb_uart_c03_full.sv:86: $finish called at 5075000 (1ps)
